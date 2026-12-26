@@ -1,0 +1,2 @@
+# The original that run.py compares with
+webcolors==25.10.0
